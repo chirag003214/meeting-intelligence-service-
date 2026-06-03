@@ -1,0 +1,7 @@
+# Normalise line endings: store as LF, check out as-is on all platforms
+* text=auto eol=lf
+
+# Force binary — no line-ending conversion
+*.db binary
+*.db-shm binary
+*.db-wal binary
